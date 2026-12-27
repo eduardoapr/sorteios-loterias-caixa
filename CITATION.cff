@@ -3,6 +3,9 @@ message: "Se usar estes dados, cite o retrato (data) e o repositório. If you us
 type: dataset
 title: "Sorteios da Mega-Sena, da Quina e da Lotofácil (histórico completo, uma linha por concurso)"
 authors:
+  - name: "Mundo das Loterias"
+    website: "https://mundodasloterias.com.br/"
+contact:
   - family-names: Rocha
     given-names: Eduardo
 abstract: "Histórico completo de sorteios de três loterias da Caixa Econômica Federal, um CSV por jogo e uma linha por concurso, com as dezenas, o número de apostas ganhadoras da faixa principal e uma marca para os sorteios em que todas as dezenas ficam entre 1 e 31. Compilado pelo Mundo das Loterias, site independente sem vínculo com a Caixa. Nada nestes dados muda a chance de ganhar; o que varia de uma combinação para outra é quantas outras apostas a escolheram."
