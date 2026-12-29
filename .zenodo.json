@@ -1,27 +1,22 @@
 {
-  "title": "Sorteios de 8 loterias da Caixa: Mega-Sena, Lotofácil, Quina, Dupla Sena, Dia de Sorte, +Milionária, Lotomania e Timemania (histórico completo, uma linha por concurso)",
+  "title": "Sorteios das loterias da Caixa: histórico completo, uma linha por concurso",
   "upload_type": "dataset",
-  "description": "<p>Histórico completo dos sorteios de oito loterias da Caixa Econômica Federal (Mega-Sena, Lotofácil, Quina, Dupla Sena, Dia de Sorte, +Milionária, Lotomania e Timemania), um arquivo CSV por jogo e uma linha por concurso: número do concurso, data, dezenas sorteadas, maior dezena, uma marca para os sorteios em que todas as dezenas são 31 ou menos (a faixa das datas de aniversário) e o número de apostas ganhadoras da faixa principal. Na Dupla Sena, os dois sorteios de cada concurso; na +Milionária, também os trevos. Compilado pelo Mundo das Loterias (mundodasloterias.com.br), site independente sem vínculo com a Caixa. A versão atualizada a cada concurso está em https://mundodasloterias.com.br/dados/. Até a versão de 27/12/2026, o conjunto tinha só a Mega-Sena, a Quina e a Lotofácil; os outros cinco jogos entraram depois.</p><p>Os arquivos da Mega-Sena, da Quina e da Lotofácil bastam para refazer o estudo Datas de aniversário e divisão de prêmio (https://mundodasloterias.com.br/estudos/datas-de-aniversario-e-divisao-de-premio/): na Mega-Sena e na Quina, os sorteios com todas as dezenas até 31 tiveram, em média, mais apostas dividindo o prêmio da faixa principal. Os outros cinco jogos não fazem parte do estudo.</p><p>O efeito é sobre dividir o prêmio, nunca sobre ganhar. Cada sorteio é independente e todas as combinações têm a mesma probabilidade. O que muda de uma combinação para outra é quantas outras apostas a escolheram: se a combinação sorteada foi pouco jogada, o prêmio é dividido entre menos ganhadores. Ter uma dezena acima de 31 não garante que a combinação seja pouco jogada. Nada nestes dados ajuda a escolher dezenas que saiam mais.</p><p><strong>English summary.</strong> Draw history of eight Brazilian lotteries run by Caixa Econômica Federal (Mega-Sena, Lotofácil, Quina, Dupla Sena, Dia de Sorte, +Milionária, Lotomania and Timemania), one CSV file per game and one row per draw: the numbers drawn, the number of top-prize winners and a flag for draws whose numbers are all 31 or lower, the range of calendar dates. Snapshot of 2026-12-28. Compiled by mundodasloterias.com.br, an independent site with no link to Caixa. The Mega-Sena, Quina and Lotofácil files back a study in which, in Mega-Sena and Quina, draws whose numbers were all 31 or lower had on average more winning bets splitting the top prize. It does not change anyone's odds: every combination is equally likely in every draw. What changes is how many other bets chose the drawn combination: if few did, the prize is split among fewer winners. Having one number above 31 does not ensure that a combination is rarely played. Study (in Portuguese): https://mundodasloterias.com.br/estudos/datas-de-aniversario-e-divisao-de-premio/. License: CC BY 4.0 for the computed columns and the file layout; the draw results are published by Caixa under its own terms of use.</p><p><strong>Licença.</strong> As colunas calculadas (maior_dezena, todas_ate_31 e, na Dupla Sena, maior_dezena_2 e todas_ate_31_2) e a organização destes arquivos estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/deed.pt-br): pode copiar, adaptar e usar, inclusive para fins comerciais, desde que dê o crédito ao Mundo das Loterias, inclua o link da licença e indique se fez alterações. Os resultados dos sorteios (concurso, data, dezenas, trevos e ganhadores) são publicados pela Caixa Econômica Federal, que tem os próprios termos de uso (https://www.caixa.gov.br/termos-de-uso/Paginas/default.aspx); a licença deste repositório não se estende a eles.</p>",
+  "description": "<p>Histórico completo dos sorteios das loterias da Caixa Econômica Federal, com um arquivo CSV por jogo e uma linha por concurso: número do concurso, data, dezenas sorteadas, maior dezena, uma marca para os sorteios em que todas as dezenas são 31 ou menos (a faixa das datas de aniversário) e o número de apostas ganhadoras da faixa principal. Nesta versão: Mega-Sena, Lotofácil, Quina, Dupla Sena (os dois sorteios de cada concurso), Dia de Sorte, +Milionária (com os trevos), Lotomania e Timemania. Compilado pelo Mundo das Loterias (mundodasloterias.com.br), site independente, sem vínculo com a Caixa. A versão atualizada a cada concurso está em https://mundodasloterias.com.br/dados/.</p><p>Os arquivos da Mega-Sena, da Quina e da Lotofácil bastam para refazer o estudo Datas de aniversário e divisão de prêmio (https://mundodasloterias.com.br/estudos/datas-de-aniversario-e-divisao-de-premio/): na Mega-Sena e na Quina, os sorteios com todas as dezenas até 31 tiveram, em média, mais apostas dividindo o prêmio da faixa principal. Os demais jogos não fazem parte do estudo.</p><p>O efeito é sobre dividir o prêmio, nunca sobre ganhar. Cada sorteio é independente e todas as combinações têm a mesma probabilidade. O que muda de uma combinação para outra é quantas outras apostas a escolheram: se a combinação sorteada foi pouco jogada, o prêmio é dividido entre menos ganhadores. Ter uma dezena acima de 31 não garante que a combinação seja pouco jogada. Nada nestes dados ajuda a escolher dezenas que saiam mais.</p><p><strong>English summary.</strong> Full draw history of Brazilian lotteries run by Caixa Econômica Federal, one CSV file per game and one row per draw: the numbers drawn, the number of top-prize winners and a flag for draws whose numbers are all 31 or lower, the range of calendar dates. Snapshot of 2026-12-28. Compiled by mundodasloterias.com.br, an independent site with no link to Caixa. Every combination is equally likely in every draw, and nothing here changes anyone's odds. License: CC BY 4.0 for the computed columns and the file layout; the draw results are published by Caixa under its own terms of use.</p><p><strong>Licença.</strong> As colunas calculadas e a organização destes arquivos estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/deed.pt-br): pode copiar, adaptar e usar, inclusive para fins comerciais, desde que dê o crédito ao Mundo das Loterias, inclua o link da licença e indique se fez alterações. Os resultados dos sorteios são publicados pela Caixa Econômica Federal, que tem os próprios termos de uso (https://www.caixa.gov.br/termos-de-uso/Paginas/default.aspx); a licença deste conjunto não se estende a eles.</p>",
   "creators": [
-    {
-      "name": "Mundo das Loterias"
-    }
+    { "name": "Mundo das Loterias" }
   ],
   "contributors": [
-    {
-      "name": "Rocha, Eduardo",
-      "type": "ProjectLeader",
-      "affiliation": "Mundo das Loterias"
-    }
+    { "name": "Rocha, Eduardo", "type": "ProjectLeader", "affiliation": "Mundo das Loterias" }
   ],
   "access_right": "open",
   "license": "other-at",
   "language": "por",
   "keywords": [
     "loteria",
+    "loterias da Caixa",
     "Mega-Sena",
-    "Quina",
     "Lotofácil",
+    "Quina",
     "Dupla Sena",
     "Dia de Sorte",
     "+Milionária",
@@ -36,21 +31,10 @@
     "Brazil"
   ],
   "related_identifiers": [
-    {
-      "identifier": "https://mundodasloterias.com.br/dados/",
-      "relation": "isDescribedBy",
-      "resource_type": "publication-other"
-    },
-    {
-      "identifier": "https://mundodasloterias.com.br/estudos/datas-de-aniversario-e-divisao-de-premio/",
-      "relation": "isSupplementTo",
-      "resource_type": "publication-other"
-    },
-    {
-      "identifier": "https://www.kaggle.com/datasets/eduardoapr/sorteios-mega-quina-lotofacil",
-      "relation": "isIdenticalTo",
-      "resource_type": "dataset"
-    }
+    { "identifier": "https://mundodasloterias.com.br/dados/", "relation": "isDescribedBy", "resource_type": "publication-other" },
+    { "identifier": "https://mundodasloterias.com.br/estudos/datas-de-aniversario-e-divisao-de-premio/", "relation": "isSupplementTo", "resource_type": "publication-other" },
+    { "identifier": "https://github.com/eduardoapr/sorteios-loterias-caixa", "relation": "isIdenticalTo", "resource_type": "dataset" },
+    { "identifier": "https://www.kaggle.com/datasets/eduardoapr/sorteios-loterias-caixa", "relation": "isIdenticalTo", "resource_type": "dataset" }
   ],
   "notes": "Licença mista: CC BY 4.0 só para as colunas calculadas e a organização dos arquivos; os resultados dos sorteios são da Caixa Econômica Federal (https://www.caixa.gov.br/termos-de-uso/Paginas/default.aspx). Ver https://mundodasloterias.com.br/dados/#licenca. Retrato datado: o concurso de corte de cada arquivo está no README."
 }
