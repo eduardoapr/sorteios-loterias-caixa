@@ -1,24 +1,31 @@
 cff-version: 1.2.0
 message: "Se usar estes dados, cite o retrato (data) e o repositório. If you use this dataset, please cite it with the snapshot date."
 type: dataset
-title: "Sorteios da Mega-Sena, da Quina e da Lotofácil (histórico completo, uma linha por concurso)"
+title: "Sorteios de 8 loterias da Caixa"
 authors:
   - name: "Mundo das Loterias"
     website: "https://mundodasloterias.com.br/"
 contact:
   - family-names: Rocha
     given-names: Eduardo
-abstract: "Histórico completo de sorteios de três loterias da Caixa Econômica Federal, um CSV por jogo e uma linha por concurso, com as dezenas, o número de apostas ganhadoras da faixa principal e uma marca para os sorteios em que todas as dezenas ficam entre 1 e 31. Compilado pelo Mundo das Loterias, site independente sem vínculo com a Caixa. Nada nestes dados muda a chance de ganhar; o que varia de uma combinação para outra é quantas outras apostas a escolheram."
+abstract: "Histórico completo dos sorteios de oito loterias da Caixa Econômica Federal, um CSV por jogo e uma linha por concurso, com as dezenas, o número de apostas ganhadoras da faixa principal e uma marca para os sorteios em que todas as dezenas são 31 ou menos. Compilado pelo Mundo das Loterias, site independente sem vínculo com a Caixa. Nada nestes dados muda a chance de ganhar; o que varia de uma combinação para outra é quantas outras apostas a escolheram."
 keywords:
   - loteria
   - Mega-Sena
   - Quina
   - Lotofácil
+  - Dupla Sena
+  - Dia de Sorte
+  - "+Milionária"
+  - Mais Milionária
+  - Lotomania
+  - Timemania
   - Caixa Econômica Federal
   - dados abertos
   - lottery
   - Brazil
+doi: 10.5281/zenodo.25696306
 license-url: "https://mundodasloterias.com.br/dados/#licenca"
 repository-code: "https://github.com/eduardoapr/sorteios-mega-quina-lotofacil"
 url: "https://mundodasloterias.com.br/dados/"
-date-released: "2026-12-27"
+date-released: "2026-12-28"
