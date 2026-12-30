@@ -55,6 +55,7 @@ Alguns jogos têm colunas a mais, no fim da linha:
 
 Cuidados ao ler:
 
+- A chave de cada linha é `concurso`, não `data`: na Quina e na Lotofácil, algumas datas aparecem em mais de um concurso.
 - Leia `dezenas` como texto. Na Lotomania, o 00 vale zero, vem primeiro e conta como 31 ou menos.
 - `todas_ate_31` vale sempre 1 na Lotofácil e no Dia de Sorte, que não têm dezena acima de 31, e é 0 em todos os concursos da Lotomania até este retrato.
 
